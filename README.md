@@ -100,3 +100,30 @@ Returns:
 ## License
 
 MIT
+
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. Push to GitHub
+2. Go to [Vercel](https://vercel.com)
+3. Import your `grace-helper-canva-app` repo
+4. Deploy (uses `vercel.json` config automatically)
+5. Copy your Vercel URL (e.g., `https://grace-helper-canva-app.vercel.app`)
+
+### Configure in Canva Developer Portal
+
+1. Go to your app settings
+2. Set **App source** to **Hosted app**
+3. Enter your Vercel URL + `/app.js`:
+   ```
+   https://grace-helper-canva-app.vercel.app/app.js
+   ```
+4. Save and test!
+
+### For Local Development
+
+```bash
+npm start
+# Then use http://localhost:8080 in Canva Developer Portal
+```
